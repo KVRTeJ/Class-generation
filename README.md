@@ -1,6 +1,6 @@
 # Class-generation - Go reconstruction
 
-[Original revision](https://github.com/KVRTeJ/Class-generation/commit/210ef1e6eb94deb2d6c6dd475adce79c99f259ae)
+[Original revision](https://github.com/KVRTeJ/Class-generation/commit/8dd05bdd6cae5111d9c64d3969173a5aadc81a8a)
 
 The author date is the original revision date. This later reconstruction approximates intermediate states.
 Qt and C++ implementation details are omitted. Some revisions share the same Go implementation.
